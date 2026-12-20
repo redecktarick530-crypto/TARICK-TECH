@@ -1,9 +1,0 @@
-{
-  "name": "tarick-pairing",
-  "scripts": { "start": "node server.js" },
-  "dependencies": {
-    "@whiskeysockets/baileys": "latest",
-    "express": "latest",
-    "pino": "latest"
-  }
-}

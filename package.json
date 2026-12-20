@@ -1,7 +1,0 @@
-{
-  "name": "tarick-pairing",
-  "dependencies": {
-    "@whiskeysockets/baileys": "latest",
-    "pino": "latest"
-  }
-}
